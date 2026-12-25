@@ -1,8 +1,8 @@
 class Swifttext < Formula
   desc "Swiss-army knife for text extraction and document conversion — built in Swift"
   homepage "https://github.com/Cocoanetics/SwiftText"
-  url "https://github.com/Cocoanetics/SwiftText/archive/refs/tags/2.11.1.tar.gz"
-  sha256 "61d4f35c0ccff26378faf87834c371380d136a075beda508f7dc56078242a34e"
+  url "https://github.com/Cocoanetics/SwiftText/archive/refs/tags/2.11.2.tar.gz"
+  sha256 "37a387fe6a5e348df31bc8b6d0e7f819da900ec5818db5f38612ea5a6fe7c2ad"
   license "MIT"
 
   # Package.swift declares swift-tools-version 6.3, which first ships in
