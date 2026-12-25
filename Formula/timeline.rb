@@ -1,8 +1,8 @@
 class Timeline < Formula
   desc "Render, master and measure audio from a JSON timeline (ClawdCast project.json)"
   homepage "https://github.com/Cocoanetics/SwiftTimeline"
-  url "https://github.com/Cocoanetics/SwiftTimeline/archive/refs/tags/1.0.0.tar.gz"
-  sha256 "d3c4dfa13d38b6ce79614ff96a19b202849f0742025689ad01b899b649ca4c3d"
+  url "https://github.com/Cocoanetics/SwiftTimeline/archive/refs/tags/1.1.0.tar.gz"
+  sha256 "7d9ed1d3ef05d89ee8e56436ffdc81a7b8c5a0238be3d642dda8ed2fe944e79a"
   license "MIT"
 
   # Package.swift declares swift-tools-version 6.2, which first ships in Xcode 26.
